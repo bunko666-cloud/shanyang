@@ -1,0 +1,6 @@
+comment = 'shanyang (台灣長鬃山羊): Taiwan address parsing/normalization, TWD97 TM2 <-> WGS84 conversion & lightweight spatial functions, no PostGIS'
+default_version = '@CARGO_VERSION@'
+module_pathname = '$libdir/shanyang'
+relocatable = false
+superuser = true
+trusted = true
